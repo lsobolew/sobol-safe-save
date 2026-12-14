@@ -1,9 +1,9 @@
 {
 	"repo": "https://github.com/WordPress/agent-skills.git",
 	"ref": "trunk",
-	"commit": "d87ee6916e740c7960b6959220c0481a41b320c7",
-	"committedAt": "2026-08-16T15:29:24-07:00",
-	"installedAt": "2026-09-20T16:38:55.631Z",
+	"commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+	"committedAt": "2026-12-14T09:22:38+01:00",
+	"installedAt": "2026-12-14T23:36:20.745Z",
 	"targets": [
 		"codex",
 		"claude"
